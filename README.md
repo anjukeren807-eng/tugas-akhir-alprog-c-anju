@@ -89,7 +89,7 @@ Jalankan program pada Windows:
 
 Link video presentasi:
 
-
+https://drive.google.com/file/d/1hRpj2ex08L7H5Su-9IX5SFqF-DLRO9R-/view?usp=sharing
 
 ## Identitas Pengembang
 
